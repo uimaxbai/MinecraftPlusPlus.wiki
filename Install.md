@@ -4,7 +4,7 @@ Minecraft++ is a Forge mod, which means you have to install it.
 
 If you have Forge already for <b>1.18.2</b> then you can skip this step.
 
-## Installing Forge:
+## Installing Forge
   Pre-cautionary step: make sure you have run 1.18.2 before in the <b>official launcher</b> and that you have downloaded the official launcher in the first place if you haven't, download it from https://minecraft.net/download.
 1. Download the correct version of Forge from here https://files.minecraftforge.net/net/minecraftforge/forge/index_1.18.2.html
 2. Save to an appropriate location
@@ -17,7 +17,7 @@ If you have Forge already for <b>1.18.2</b> then you can skip this step.
 7. Forge should be installed!
 8. Final step: make sure you run the modded version of Minecraft before you move on.
 
-## Installing the mod:
+## Installing the mod
 1. Copy the `plusplus*.*.*-*.**.*.jar` file to your .minecraft folder.
 2. For the official Minecraft launcher and many others it is:
   Windows: Open up File Explorer, double-click on the bar on the top that shows your path, then type in
