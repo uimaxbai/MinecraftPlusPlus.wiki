@@ -20,8 +20,8 @@ Installing the mod:
 1. Copy the `plusplus*.*.*-*.**.*.jar` file to your .minecraft folder.
 2. For the official Minecraft launcher and many others it is:
   Windows: Open up File Explorer, double-click on the bar on the top that shows your path, then type in
-  `%APPDATA%\Roaming\.minecraft\mods`. Paste the file into here.
-  Mac: Open a Finder window, press Cmd+Shift+G. Paste in `~/Library/Application Support/minecraft/mods`.
+  `%APPDATA%\Roaming\.minecraft\mods`. Paste the file into here.<br>
+  Mac: Open a Finder window, press Cmd+Shift+G. Paste in `~/Library/Application Support/minecraft/mods`.<br>
   Linux (mainly on Ubuntu): If you used `snap install` to install Minecraft then you should paste it at at `~/snap/minecraft-launcher-ot/67/.minecraft\mods`.
 
 Relaunch Minecraft, and you're good to go!
