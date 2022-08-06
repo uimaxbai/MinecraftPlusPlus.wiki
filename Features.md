@@ -1,0 +1,1 @@
+Down here are all the features of Minecraft++. Work your way through them to know what everything does, or simply hover over the item.
