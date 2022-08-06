@@ -1,0 +1,1 @@
+Minecraft++ is made under the Academic Free Liscence v3.0. This means you can use it in anything you want, but I would rather for you to not blatantly copy me, but instead to add your own features into this mod.
