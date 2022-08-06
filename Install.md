@@ -10,6 +10,7 @@ If you have Forge already for <b>1.18.2</b> then you can skip this step.
 3. Double-click it
 4. <i>For Mac users only: if you open it and it shows up like the image below, go to System Preferences (or Settings in Ventura)/Privacy and Security and click 'Allow' next to 'Application was blocked'.</i>
   <img src="https://user-images.githubusercontent.com/61615730/183239074-8b1e034d-029e-4eb9-badd-7f04769ee698.png" height="250">
+
 5. Click 'Install' if you are on the normal Minecraft launcher.
 6. If not, read the seperate documentation for your launcher.
 7. Forge should be installed!
